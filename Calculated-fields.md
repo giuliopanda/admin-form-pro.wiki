@@ -7,6 +7,9 @@ If the calculated field is generated in the list, it is recalculated every time 
 Find the list of attributes in the plugin's internal documentation.
 
 # Calculated fields on entry forms.
+Crea una lista a partire da una nuova tabella. Ora puoi creare nuovi campi e selezionare come tipo "campo calcolato". Una volta selezionato poco più in basso apparirà una textarea in cui poter scrivere la formula: "Calculated Field: formula".
+![export](https://github.com/giuliopanda/repo/blob/main/database_press_screenshot08.png)
+
 To retrieve the other columns of the same record in a form you must use the shortened name of the table that you find at the beginning of the table as a reference. Then add the column name and finally any attributes
 ```
 [%mytable.column attributes]
